@@ -6,20 +6,20 @@ Download the GenAI Follow Notebook
 This will be your guide for the demos
 Listen well and fill in the <> during the lecture
 
-If you get lost then there is a Complete notebook you can reference
+- If you get lost then there is a Complete notebook you can reference
 
-If you have any questions or errors feel free to leave it in chat and a proctor will get to you
+- If you have any questions or errors feel free to leave it in chat and a proctor will get to you
 
 ## For submitting Hands On Activities
 For submissions create a branch with the following format
 
-**submission/FirstInitial_LastName**
+- **submission/FirstInitial_LastName**
 
-so if your name is Juan Dela Crus III
+- so if your name is Juan Dela Crus III
 
-Just put submission/J_DelaCruz as your branch
+- Just put submission/J_DelaCruz as your branch
 
-Ensure you add the changes to the GenAI Follow Notebook
+ Ensure you add the changes to the GenAI Follow Notebook
 
 
 
