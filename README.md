@@ -10,7 +10,7 @@ Listen well and fill in the <> during the lecture
 
 - If you have any questions or errors feel free to leave it in chat and a proctor will get to you
 
-## For submitting Hands On Activities
+## For submitting Challenges
 For submissions create a branch with the following format
 
 - **submission/FirstInitial_LastName**
