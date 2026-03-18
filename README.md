@@ -1,4 +1,4 @@
-# YBLL Masterclass Advanced GenAI Demos and Hands On Activities
+# YBLL Masterclass Advanced GenAI Demos and Challenges
 
 ## For Demos
 Download the GenAI Follow Notebook
